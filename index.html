@@ -10,8 +10,16 @@
 <meta property="og:description" content="Daily reminders that work offline. Free for Android 16 and up, with no ads.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23A9D8C6'/%3E%3Cpath d='M7 22V10l9 9 9-9v12' fill='none' stroke='%231A2531' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
-:root{color-scheme:dark;--ink:#F4F5F5;--muted:#A7B0B8;--accent:#A9D8C6;--line:#26323F;font:100%/1.55 system-ui,sans-serif;background:#000;color:var(--ink)}*{box-sizing:border-box}body{max-width:70rem;margin:auto;padding:0 clamp(1.15rem,5vw,4rem)}header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem}header{padding:1rem 0;border-bottom:1px solid var(--line)}.brand{font-size:1.35rem;font-weight:700;letter-spacing:-.05em;display:flex;align-items:center;gap:.55rem}.mark{background:var(--accent);border-radius:.6rem;padding:.4rem;width:2.1rem;height:2.1rem;color:#1A2531}svg{width:1.5rem;height:1.5rem;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}a{color:inherit;display:inline-flex;align-items:center;min-height:48px;text-underline-offset:.25em}a:focus-visible{outline:3px solid white;outline-offset:4px}header a,footer a{color:var(--muted);font-size:.875rem}.hero{padding:clamp(3rem,7vw,6rem) 0;display:grid;align-items:center;gap:3rem}.label{margin:0;color:var(--accent);font:600 .75rem/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em}h1,h2,h3,p{margin:0}h1{font-size:clamp(3rem,7.8vw,5.7rem);line-height:1;letter-spacing:-.065em;font-weight:620;margin:1rem 0}h1 span{display:block;color:var(--accent)}.promise{color:var(--muted);font-size:1.125rem}.download{margin:1.75rem 0 .65rem;padding:.9rem 1.4rem;gap:.7rem;border-radius:.9rem;background:var(--accent);color:#1A2531;text-decoration:none;font-weight:700}.download:hover{background:#83A89E}.meta{color:var(--muted);font-size:.85rem}.compat{margin-top:1.25rem;font-size:.95rem}.phone{display:block;width:min(100%,18rem);height:auto;margin:auto;background:#000;border:3px solid var(--line);border-radius:1.75rem;box-shadow:0 0 3rem #A9D8C61C}.features{display:grid;gap:1.6rem;padding:2rem 0;border-block:1px solid var(--line)}.features svg{color:var(--accent);margin-bottom:.55rem}h3{font-size:1.1rem}.features p,li p{color:var(--muted);margin-top:.25rem}#install{padding:3rem 0}h2{font-size:clamp(2rem,4vw,2.7rem);letter-spacing:-.05em}ol{padding:0;list-style:none;counter-reset:step;display:grid;gap:1rem}li{counter-increment:step;background:#1A2531;border:1px solid var(--line);border-radius:1rem;padding:1.25rem}li::before{content:'0' counter(step);display:block;color:var(--accent);font: .8rem/1.5 ui-monospace,monospace;margin-bottom:1rem}footer{border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);padding:1rem 0;flex-wrap:wrap}footer a{min-width:48px}@media(min-width:46rem){.hero{grid-template-columns:1.25fr 1fr}.features{grid-template-columns:repeat(4,1fr)}ol{grid-template-columns:repeat(3,1fr)}}
-.demo{text-align:center;min-width:0}.phone{display:grid;overflow:hidden;touch-action:pan-y pinch-zoom}.slide{grid-area:1/1;opacity:0;pointer-events:none;transition:opacity .18s ease;background:center/cover no-repeat}.slide[aria-hidden=false]{opacity:1;pointer-events:auto}.slide video{display:block;width:100%;height:auto}.slide.failed video{visibility:hidden}.tools,.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem}.tools{margin:.85rem 0 .45rem}.tools[hidden]{display:none}.tools button{position:relative;overflow:hidden;min-height:48px;min-width:48px;padding:.4rem .65rem;background:#1A2531;color:var(--ink);border:1px solid var(--line);border-radius:1rem;font:inherit;cursor:pointer}.tools button:focus-visible{outline:3px solid white;outline-offset:2px}.tabs [aria-selected=true]{border-color:var(--accent);color:var(--accent)}.tabs [aria-selected=true]::after{content:'';position:absolute;inset:auto 0 0;height:3px;background:var(--accent);transform-origin:left;transform:scaleX(var(--progress,0))}.demo .meta{min-height:3.1em}@media(prefers-reduced-motion:reduce){.slide{transition:none}}
+:root{color-scheme:dark;--ink:#F4F5F5;--muted:#A7B0B8;--accent:#A9D8C6;--line:#26323F;font:100%/1.55 system-ui,sans-serif;background:#000;color:var(--ink)}*{box-sizing:border-box}body{max-width:70rem;margin:auto;padding:0 clamp(1.15rem,5vw,4rem)}header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem}header{padding:1rem 0;border-bottom:1px solid var(--line)}.brand{font-size:1.35rem;font-weight:700;letter-spacing:-.05em;display:flex;align-items:center;gap:.55rem}.mark{background:var(--accent);border-radius:.6rem;padding:.4rem;width:2.1rem;height:2.1rem;color:#1A2531}svg{width:1.5rem;height:1.5rem;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}a{color:inherit;display:inline-flex;align-items:center;min-height:48px;text-underline-offset:.25em}a:focus-visible{outline:3px solid white;outline-offset:4px}header a,footer a{color:var(--muted);font-size:.875rem}.hero{padding:clamp(3rem,7vw,6rem) 0;display:grid;align-items:center;gap:3rem}.label{margin:0;color:var(--accent);font:600 .75rem/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em}h1,h2,h3,p{margin:0}h1{font-size:clamp(3rem,7.8vw,5.7rem);line-height:1;letter-spacing:-.065em;font-weight:620;margin:1rem 0}h1 span{display:block;color:var(--accent)}.promise{color:var(--muted);font-size:1.125rem}.download{margin:1.75rem 0 .65rem;padding:.9rem 1.4rem;gap:.7rem;border-radius:.9rem;background:var(--accent);color:#1A2531;text-decoration:none;font-weight:700}.download:hover{background:#83A89E}.meta{color:var(--muted);font-size:.85rem}.compat{margin-top:1.25rem;font-size:.95rem}.features{display:grid;gap:1.6rem;padding:2rem 0;border-block:1px solid var(--line)}.features svg{color:var(--accent);margin-bottom:.55rem}h3{font-size:1.1rem}.features p,li p{color:var(--muted);margin-top:.25rem}#install{padding:3rem 0}h2{font-size:clamp(2rem,4vw,2.7rem);letter-spacing:-.05em}ol{padding:0;list-style:none;counter-reset:step;display:grid;gap:1rem}li{counter-increment:step;background:#1A2531;border:1px solid var(--line);border-radius:1rem;padding:1.25rem}li::before{content:'0' counter(step);display:block;color:var(--accent);font: .8rem/1.5 ui-monospace,monospace;margin-bottom:1rem}footer{border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);padding:1rem 0;flex-wrap:wrap}footer a{min-width:48px}@media(min-width:46rem){.hero{grid-template-columns:1.25fr 1fr}.features{grid-template-columns:repeat(4,1fr)}ol{grid-template-columns:repeat(3,1fr)}}
+.demo{text-align:center;min-width:0}
+.phone{position:relative;display:grid;overflow:hidden;width:min(100%,280px);margin:auto;padding:2px;background:#1A2531;border:1px solid #495961;border-radius:1.75rem;box-shadow:inset 0 1px #A9D8C648,var(--glow-x,-8px) 8px 48px #A9D8C61C;transition:box-shadow .45s ease;touch-action:pan-y pinch-zoom}
+.slide{grid-area:1/1;min-width:0;border-radius:1.55rem;overflow:hidden;opacity:0;transform:scale(.98);pointer-events:none;transition:opacity .28s ease,transform .28s ease-out;background:center/cover no-repeat}
+.slide[aria-hidden=false]{opacity:1;transform:none}.slide video{display:block;width:100%;height:auto}.slide.failed video{visibility:hidden}
+#playback{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;border-radius:inherit;background:transparent;cursor:pointer}#playback:focus-visible{outline:2px solid var(--accent);outline-offset:-4px}
+.tabs{display:flex;gap:6px;width:min(100%,180px);margin:.35rem auto 0}.tabs[hidden]{display:none}.tabs button{flex:1;position:relative;min-height:48px;border:0;background:transparent;cursor:pointer}.tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.tabs button::before,.tabs button::after{content:'';position:absolute;inset:calc(50% - 2px) 0 auto;height:3px;border-radius:2px;background:#46525e}.tabs button::after{background:var(--accent);transform-origin:left;transform:scaleX(0)}.tabs [aria-selected=true]::before{background:#66887c}.tabs [aria-selected=true]::after{transform:scaleX(calc(.12 + .88 * var(--progress,0)));transition:transform .2s linear}.demo.paused .tabs [aria-selected=true]{opacity:.65}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.captions{display:grid}.captions p{grid-area:1/1;opacity:0;transition:opacity .28s ease}.captions [aria-hidden=false]{opacity:1}.captions .label{display:block;margin-bottom:.2rem;font-size:.67rem}
+@media(prefers-reduced-motion:reduce){.phone,.slide,.captions p,.tabs [aria-selected=true]::after{transition:none}.slide{transform:none}}
 </style>
 </head>
 <body>
@@ -28,13 +36,15 @@
 <div class="slide" id="today" role="tabpanel" aria-labelledby="tab-today" aria-hidden="false"><video muted playsinline preload="auto" poster="today.webp" src="today.mp4" width="540" height="1170" aria-label="Mark Omega-3 as taken, see the Undo bar, then pet the puppy coach."></video></div>
 <div class="slide" id="medicines" role="tabpanel" aria-labelledby="tab-medicines" aria-hidden="true"><video muted playsinline preload="none" poster="medicines.webp" src="medicines.mp4" width="540" height="1170" aria-label="Scroll through the medicines list with the kitten coach in the top bar."></video></div>
 <div class="slide" id="diary" role="tabpanel" aria-labelledby="tab-diary" aria-hidden="true"><video muted playsinline preload="none" poster="diary.webp" src="diary.mp4" width="540" height="1170" aria-label="Open Add diary entry in the food and symptoms diary with the bunny coach."></video></div>
-</div>
-<div class="tools" hidden><div class="tabs" role="tablist" aria-label="App screens">
-<button role="tab" id="tab-today" aria-controls="today" aria-selected="true">Today</button>
-<button role="tab" id="tab-medicines" aria-controls="medicines" aria-selected="false" tabindex="-1">Medicines</button>
-<button role="tab" id="tab-diary" aria-controls="diary" aria-selected="false" tabindex="-1">Diary</button></div>
-<button id="playback" aria-label="Play app preview">Play</button></div>
-<p class="meta" id="caption">Tap Taken. Your coach cheers you on.</p></div></section>
+<button id="playback" hidden aria-label="Meds app preview, press to pause"></button></div>
+<div class="tabs" role="tablist" aria-label="App screens" hidden>
+<button role="tab" id="tab-today" aria-controls="today" aria-selected="true"><span class="sr-only">Today</span></button>
+<button role="tab" id="tab-medicines" aria-controls="medicines" aria-selected="false" tabindex="-1"><span class="sr-only">Medicines</span></button>
+<button role="tab" id="tab-diary" aria-controls="diary" aria-selected="false" tabindex="-1"><span class="sr-only">Diary</span></button></div>
+<div class="captions meta">
+<p aria-hidden="false"><span class="label">Today</span>Mark a dose as taken.</p>
+<p aria-hidden="true"><span class="label">Medicines</span>See your medicines and times.</p>
+<p aria-hidden="true"><span class="label">Diary</span>Log meals and how you feel.</p></div></div></section>
 <section class="features" aria-label="Features">
 <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 17h16l-2-3V9a6 6 0 0 0-12 0v5zm6 3a2 2 0 0 0 4 0"/></svg><h3>One tap for Taken</h3><p>Mark a dose right from its quiet notification.</p></div>
 <div><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><h3>A gentle nudge</h3><p>Haven’t tapped Taken? Get one follow-up after 30 minutes.</p></div>
@@ -50,14 +60,15 @@
   const tabs = [...document.querySelectorAll('.tabs button')];
   const toggle = document.querySelector('#playback');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  const captions = ['Tap Taken. Your coach cheers you on.', 'All your medicines and times in one place.', 'Note food and how you feel, then export to Excel.'];
+  const captions = document.querySelectorAll('.captions p');
   let active = 0, enabled = !motion.matches, visible = false, timer, generation = 0;
   const next = () => (active + 1) % videos.length;
   function sync() {
     const request = ++generation;
     clearTimeout(timer);
-    toggle.textContent = enabled ? 'Pause' : 'Play';
-    toggle.setAttribute('aria-label', toggle.textContent + ' app preview');
+    toggle.hidden = motion.matches;
+    toggle.setAttribute('aria-label', 'Meds app preview, press to ' + (enabled ? 'pause' : 'play'));
+    phone.parentElement.classList.toggle('paused', !enabled);
     const video = videos[active];
     if (!enabled || !visible || document.hidden) { video.pause(); return; }
     if (video.error) { timer = setTimeout(() => select(next()), 3500); return; }
@@ -76,6 +87,7 @@
       v.parentElement.setAttribute('aria-hidden', !selected);
       tabs[i].setAttribute('aria-selected', selected);
       tabs[i].tabIndex = selected ? 0 : -1;
+      captions[i].setAttribute('aria-hidden', !selected);
     });
     const video = videos[active];
     if (!video.error) {
@@ -83,7 +95,7 @@
       else video.currentTime = 0;
     }
     phone.parentElement.style.setProperty('--progress', 0);
-    document.querySelector('#caption').textContent = captions[active];
+    phone.style.setProperty('--glow-x', `${(active - 1) * 8}px`);
     if (focusTab) tabs[active].focus({preventScroll:true});
     sync();
   }
@@ -108,10 +120,11 @@
       select((i + (event.key === 'ArrowLeft' ? -1 : 1) + tabs.length) % tabs.length);
     };
   });
-  let start;
+  let start, swiped = false;
   phone.onpointerdown = e => {
+    swiped = false;
     if (!e.isPrimary || e.pointerType !== 'touch') return;
-    phone.setPointerCapture(e.pointerId);
+    e.target.setPointerCapture(e.pointerId);
     start = [e.pointerId, e.clientX, e.clientY];
   };
   phone.onpointercancel = () => { start = null; };
@@ -119,14 +132,19 @@
     if (!start || e.pointerId !== start[0]) return;
     const dx = e.clientX - start[1], dy = e.clientY - start[2];
     start = null;
-    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) select(dx < 0 ? next() : (active + 2) % 3);
+    swiped = Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy);
+    if (swiped) select(dx < 0 ? next() : (active + 2) % 3);
   };
-  toggle.onclick = () => { enabled = !enabled; sync(); };
-  motion.addEventListener('change', () => { if (motion.matches) { enabled = false; select(active); } });
+  toggle.onclick = event => {
+    if (swiped && event.detail) return;
+    enabled = !enabled;
+    sync();
+  };
+  motion.addEventListener('change', () => { if (motion.matches) { enabled = false; select(active); } else sync(); });
   document.addEventListener('visibilitychange', sync);
   new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(phone);
   sync();
-  document.querySelector('.tools').hidden = false;
+  document.querySelector('.tabs').hidden = false;
 })();
 (async () => {
   try {
